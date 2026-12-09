@@ -1,0 +1,10 @@
+@import 'tailwindcss';
+
+:root {
+  color-scheme: light dark;
+}
+
+/* Chrome gives extension pages `font: 75% "Segoe UI", Tahoma` */
+body {
+  @apply bg-white font-sans text-base text-zinc-900 antialiased dark:bg-zinc-900 dark:text-zinc-100;
+}

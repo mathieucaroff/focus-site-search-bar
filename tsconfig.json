@@ -1,0 +1,8 @@
+{
+  "compilerOptions": {
+    "jsx": "react-jsx",
+    "types": ["node"]
+  },
+  "exclude": [".output", "**/*.test.ts"],
+  "extends": "./.wxt/tsconfig.json"
+}

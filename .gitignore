@@ -1,12 +1,16 @@
-# Hidden sources
-trash
-trash.*
-wip
-wip.*
+/*
 
-# Build products
-*.xpi
-*.zip
+!/entrypoints/
+!/lib/
+!/public/
+!/screenshot/
+!/ui/
 
-# Local configurations
-.vscode
+!/.editorconfig
+!.gitignore
+!/.prettierrc
+!/bun.lock
+!/package.json
+!/README.md
+!/tsconfig.json
+!/wxt.config.ts
